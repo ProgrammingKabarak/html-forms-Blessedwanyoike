@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Company Registration / Service Request Form</title>
+</head>
+<body>
+
+    <h1>Company Registration / Service Request Form</h1>
+
+    <form>
+
+        <h2>Company Information</h2>
+
+        <label>Company Name:</label><br>
+        <input type="text" name="company_name"><br><br>
+
+        <label>Business Registration Number:</label><br>
+        <input type="text" name="registration_number"><br><br>
+
+        <label>Industry Type:</label><br>
+        <input type="text" name="industry"><br><br>
+
+        <label>Company Address:</label><br>
+        <textarea name="address" rows="4" cols="40"></textarea><br><br>
+
+        <h2>Contact Person Details</h2>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="full_name"><br><br>
+
+        <label>Email Address:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone"><br><br>
+
+        <label>Position:</label><br>
+        <input type="text" name="position"><br><br>
+
+        <h2>Service Request Details</h2>
+
+        <label>Service Required:</label><br>
+        <select name="service">
+            <option>Website Development</option>
+            <option>Mobile App Development</option>
+            <option>Network Installation</option>
+            <option>IT Support</option>
+            <option>Cloud Services</option>
+        </select><br><br>
+
+        <label>Priority Level:</label><br>
+        <input type="radio" name="priority" value="Low"> Low
+        <input type="radio" name="priority" value="Medium"> Medium
+        <input type="radio" name="priority" value="High"> High
+        <br><br>
+
+        <label>Project Description:</label><br>
+        <textarea name="description" rows="5" cols="50"></textarea><br><br>
+
+        <label>Preferred Start Date:</label><br>
+        <input type="date" name="start_date"><br><br>
+
+        <label>
+            <input type="checkbox" name="agreement">
+            I confirm that the information provided is accurate.
+        </label><br><br>
+
+        <input type="submit" value="Submit Request">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
